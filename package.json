@@ -1,0 +1,46 @@
+{
+    "id": "santacrash",
+    "name": "@jfvilas/kwirth-plugin-santacrash",
+    "displayName": "Santa Crash",
+    "extensionType": "plugin",
+    "publisher": "@jfvilas",
+    "version": "0.1.0",
+    "tags": [
+        "kubernetes",
+        "observability",
+        "game"
+    ],
+    "license": "MIT",
+    "description": "Santa Crash channel plugin for Kwirth - your Kubernetes pods as presents on Santa's sleigh: healthy pods are wrapped gifts, failing ones are crashed, smoking or broken presents",
+    "icon": "<svg viewBox='0 0 24 24'><path fill='#d62828' d='M3 11h18v10H3z'></path><path fill='#b51f1f' d='M2 7h20v4H2z'></path><path fill='#f2c14e' d='M11 7h2v14h-2z'></path><path fill='#f2c14e' d='M12 7C11 4.5 8.5 2.5 6.8 3.6 5.4 4.6 7 7 12 7zM12 7c1-2.5 3.5-4.5 5.2-3.4C18.6 4.6 17 7 12 7z'></path></svg>",
+    "website": "https://kwirthmagnify.dev",
+    "requiresRestart": false,
+    "requiresExtension": [],
+    "type": "module",
+    "scripts": {
+        "build": "node build.mjs",
+        "watch": "node watch.mjs",
+        "preview": "node preview/build.mjs",
+        "shot": "node preview/shot.mjs",
+        "test": "node tests/run.mjs"
+    },
+    "dependencies": {
+        "@kwirthmagnify/kwirth-common": "^0.5.94",
+        "@kwirthmagnify/kwirth-common-back": "^0.6.19",
+        "@kwirthmagnify/kwirth-common-front": "^0.5.79"
+    },
+    "devDependencies": {
+        "@kubernetes/client-node": "^1.4.0",
+        "@mui/icons-material": "9.5.0",
+        "@mui/material": "9.5.0",
+        "@types/express": "^4.17.21",
+        "@types/node": "^20.12.13",
+        "@types/react": "^18.3.0",
+        "c8": "^12.0.0",
+        "esbuild": "^0.27.2",
+        "playwright-core": "^1.61.1",
+        "react": "^18.3.0",
+        "react-dom": "^18.3.0",
+        "typescript": "^5.4.0"
+    }
+}
